@@ -24,4 +24,5 @@ Code van formulier:
 Vervolgens heb ik op vrijdag om feedback gevraagd. Ik kwam na deze issues erachter dat mijn ontwerp er wel mooi uitzag, maar mijn code beter kon. Ik heb al deze issues verwerkt en kwam toen tot een definitief resultaat. 
 
 ## Testen
-Ik heb vervolgens mijn pagina getest waar mijn formulier 
+Ik heb vervolgens mijn pagina getest waar mijn formulier en buttons op stonden.
+Hier een link naar de website: https://rayansp.github.io/all-human-accessible-website/ 
