@@ -12,6 +12,9 @@ Wij hebben dus de opdracht gekregen om een onderdeel te bouwen in de huisstijl v
 ## Ontwerpen
 Ik ben wat gaan schetsen en had vervolgens een duidelijk ontwerp bij het maken van een formulier en button.
 
+![Foto 08-12-2022 13 11 16](https://user-images.githubusercontent.com/112861069/206443924-a62d0ea9-b144-4e88-8ec5-2bad09010d4a.jpg)
+
+
 ## Bouwen
 Het bouwen van de button en formulier ging wel redelijk, het was geen hogere wiskunde. De button en het formulier kwam goed overeen met mijn schets. Hier was ik dus tevreden mee. 
 
