@@ -16,11 +16,13 @@ Ik ben wat gaan schetsen en had vervolgens een duidelijk ontwerp bij het maken v
 Het bouwen van de button en formulier ging wel redelijk, het was geen hogere wiskunde. De button en het formulier kwam goed overeen met mijn schets. Hier was ik dus tevreden mee. 
 
 Code van button:
+
 <img width="403" alt="Schermafbeelding 2022-12-08 om 12 47 02" src="https://user-images.githubusercontent.com/112861069/206438701-564c6ecc-3868-4edd-935f-8ab90525fe66.png">
 <img width="318" alt="Schermafbeelding 2022-12-08 om 12 47 15" src="https://user-images.githubusercontent.com/112861069/206438712-0cc26abb-c4d5-4558-8160-1b2bad775fce.png">
 
 
 Code van formulier:
+
 <img width="434" alt="Schermafbeelding 2022-12-08 om 12 46 14" src="https://user-images.githubusercontent.com/112861069/206438521-32f5c294-65a9-448f-959c-e0437a45ed74.png">
 <img width="677" alt="Schermafbeelding 2022-12-08 om 12 45 50" src="https://user-images.githubusercontent.com/112861069/206438540-0d69aa9f-c1b0-428f-b295-9014c843dfa7.png">
 
