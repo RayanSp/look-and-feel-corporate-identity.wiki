@@ -18,6 +18,7 @@ Het bouwen van de button en formulier ging wel redelijk, het was geen hogere wis
 Code van button:
 
 <img width="403" alt="Schermafbeelding 2022-12-08 om 12 47 02" src="https://user-images.githubusercontent.com/112861069/206438701-564c6ecc-3868-4edd-935f-8ab90525fe66.png">
+
 <img width="318" alt="Schermafbeelding 2022-12-08 om 12 47 15" src="https://user-images.githubusercontent.com/112861069/206438712-0cc26abb-c4d5-4558-8160-1b2bad775fce.png">
 
 
